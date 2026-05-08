@@ -1,12 +1,9 @@
-### Hi!
+I'm a cognitive scientist working at the Institute of Advanced Studies, Centre for Modern Interdisciplinary Technologies, Nicolaus Copernicus University in Toruń, Poland.
+In my research I explore how network organisation and dynamics shape our experience. I'm also passionate about human creativity, music, philosophy, nature, photography, dance, and singing. I love to improvise in every domain of my life — from playing around with various musical instruments to combining seemingly distant concepts in science.
 
-I'm a cognitive scientist working at the Centre for Modern Interdisciplinary Technologies at Nicolaus Copernicus University, Toruń, Poland. 
-In my research I want to understand how the network organization and dynamics shape our experience. I’m also passionate about human creativity, music, philosophy, nature, photography, dance, and singing. I love to improvise in every domain of my life - from playing around with various musical instruments to combining seemingly distant concepts in science.
+---
 
-### Links:
-
-<a href="https://phi-ncu.github.io/"> Phi Lab</a><br> 
-<a href="https://github.com/kfinc/CV/blob/master/Finc_CV.pdf">CV</a><br>
-<a href="https://scholar.google.pl/citations?user=mBE4nHsAAAAJ&hl=pl">Scholar</a><br>
-<a href="https://github.com/kfinc">GitHub</a><br>
-
+<a href="https://github.com/kfinc/CV/blob/master/Finc_CV.pdf">CV</a> · 
+<a href="https://scholar.google.com/citations?user=mBE4nHsAAAAJ">Scholar</a> · 
+<a href="https://orcid.org/0000-0001-9753-089X">ORCID</a> · 
+<a href="https://github.com/kfinc">GitHub</a>

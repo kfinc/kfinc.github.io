@@ -7,14 +7,14 @@ permalink:        pretty
 
 # Setup
 title:            Karolina Finc
-tagline:          'Cognitive Neuroscientist'
-description:     
+tagline:          'Cognitive Scientist · Network Neuroscience'
+description:
 url:              https://kfinc.github.io/
 baseurl:          /
 
 author:
   name:           'Karolina Finc'
-  url:            https://twitter.com/karofinc
+  url:            https://github.com/kfinc
 
 paginate:         5
 

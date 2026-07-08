@@ -7,5 +7,5 @@ In my research I explore how network organisation and dynamics shape our experie
 
 <a href="https://github.com/kfinc/CV/blob/master/Finc_CV.pdf">CV</a> · 
 <a href="https://scholar.google.com/citations?user=mBE4nHsAAAAJ">Scholar</a> · 
-<a href="https://orcid.org/0000-0001-9753-089X">ORCID</a> · 
+<a href="https://orcid.org/0000-0002-0157-030X">ORCID</a> · 
 <a href="https://github.com/kfinc">GitHub</a>

@@ -1,6 +1,6 @@
 ### Hi!
 
-I'm a cognitive scientist working at the Institute of Advanced Studies, Centre for Modern Interdisciplinary Technologies, Nicolaus Copernicus University in Toruń, Poland.
+I'm a cognitive scientist working at the Institute of Advanced Studies, Centre for Modern Interdisciplinary Technologies, Nicolaus Copernicus University in Toruń, Poland. I lead the <a href="https://human-network-lab.umk.pl/">Human Network Lab</a>, where we study the human brain and body as an interacting network.
 In my research I explore how network organisation and dynamics shape our experience. I'm also passionate about human creativity, music, philosophy, nature, photography, dance, and singing. I love to improvise in every domain of my life — from playing around with various musical instruments to combining seemingly distant concepts in science.
 
 ---
